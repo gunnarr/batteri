@@ -36,7 +36,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "pyicloud", specifier = "==2026.12.1" },
+    { name = "pyicloud", specifier = "==2026.12.4" },
     { name = "rich", specifier = ">=15.0.0" },
 ]
 
@@ -737,7 +737,7 @@ wheels = [
 
 [[package]]
 name = "pyicloud"
-version = "2026.12.1"
+version = "2026.12.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "certifi" },
@@ -753,9 +753,9 @@ dependencies = [
     { name = "typing-extensions" },
     { name = "tzlocal" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/62/f2/03417d68fefe68d891318fd89d4aba90ca2c12b396e353af4583535349ab/pyicloud-2026.12.1.tar.gz", hash = "sha256:951a9e60c4025cd934e912f0673b5512b8172a469e61a796c9763102f07dbd3e", size = 1446212, upload-time = "2026-12-13T20:26:46.581Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/4c/a4/882b3f13ead0a51a020aa52e994716db5c7aae5f52db6aad04f8a28cb638/pyicloud-2026.12.4.tar.gz", hash = "sha256:18971723a684ee63586febf2ef3bed25914e72b7e9d7c724ead54709825d1566", size = 1448995, upload-time = "2026-12-18T10:28:59.406Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/c3/cb/f64c9b48d65d5693495ab6437cd67cc58c2a8bcad609e0087c71d276d740/pyicloud-2026.12.1-py3-none-any.whl", hash = "sha256:b6964270067bf1b88a8d84227379f97260227b106af260d1574cec86d5175226", size = 612154, upload-time = "2026-12-13T20:26:44.998Z" },
+    { url = "https://files.pythonhosted.org/packages/71/0a/185cd0d874c0e7ede8a1bc880d43841ad4054633a638b8d0ab0d142d6f75/pyicloud-2026.12.4-py3-none-any.whl", hash = "sha256:f782a774772047c355ddd486c8efa4cce616765a8e65861406cfd8112b33ec31", size = 613374, upload-time = "2026-12-18T10:28:57.851Z" },
 ]
 
 [[package]]
